@@ -8,9 +8,11 @@ https://docs.google.com/spreadsheets/d/1UIf8hAUptJh2spfXuyrhGxHV_eaP7zasBhPn-Ddr
 
 ## At a Glance
 
-*Debt Maturity Profile (2025–2027)*
+![Refinancing wall headline](assets/refi_wall_headline.svg)
 
-![Debt Maturity Profile](assets/debt_maturity_profile.png)
+- Simon Property Group carries the most exposure: **41% of its debt reprices in 2025–27**, adding about 3.6% of FFO in annual interest
+- Boston Properties and Simon land in the **Red Zone** once leverage and operating resilience are layered on top
+- Prologis and Equity Residential stay insulated by stronger cash flow and lower repricing
 
 ## Business Question
 Which companies face the greatest refinancing risk between 2025–2027 if interest rates remain elevated, and what balance-sheet characteristics determine survivability versus distress?
@@ -104,3 +106,5 @@ The primary analytical model is maintained in Google Sheets and linked above.
 ### Stress Test Results (Liquidity & Coverage Impact)
 ![Stress Test Results](assets/stress_test_results.png)
 
+### Debt Maturity Profile (2025–2027)
+![Debt Maturity Profile](assets/debt_maturity_profile.png)
