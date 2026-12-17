@@ -6,6 +6,12 @@ https://docs.google.com/spreadsheets/d/1UIf8hAUptJh2spfXuyrhGxHV_eaP7zasBhPn-Ddr
 
 ---
 
+## At a Glance
+
+*Debt Maturity Profile (2025–2027)*
+
+![Debt Maturity Profile](assets/debt_maturity_profile.png)
+
 ## Business Question
 Which companies face the greatest refinancing risk between 2025–2027 if interest rates remain elevated, and what balance-sheet characteristics determine survivability versus distress?
 
@@ -88,8 +94,6 @@ The primary analytical model is maintained in Google Sheets and linked above.
 
 *Screenshots reflect executive-level outputs and decision-support views.*
 
-### Debt Maturity Profile (2025–2027)
-![Debt Maturity Profile](assets/debt_maturity_profile.png)
 
 ### Refinancing Risk Classification (Red Zone Analysis)
 ![Red Zone Classification](assets/red_zone_classification.png)
