@@ -73,7 +73,7 @@ This project demonstrates how finance teams translate macro conditions into acti
 
 ## Appendix: Model Screenshots
 
-*Note: these screenshots were taken before the December 2026 corrections (Boston Properties maturities restated in dollars, the stress test set to a full +200 bps, and the resilience score and Red Zone thresholds fixed). The linked Google Sheet and the chart in the README are current.* (Executive Review Views)
+*Screenshots refreshed from the live Google Sheet in December 2026, after the corrections.* (Executive Review Views)
 
 *Screenshots reflect executive-level outputs and decision-support views.*
 
