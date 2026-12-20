@@ -1,31 +1,30 @@
 # The 2025–2027 Refinancing Wall
 
-Stress tests four REITs for debt that has to be refinanced in 2025–27 at higher rates, then layers on leverage and operating resilience to decide who lands in the "Red Zone."
+**Skills:** Google Sheets · debt maturity analysis · interest rate stress testing · REIT credit analysis · scoring models
+
+I wanted to see which REITs get hurt most when debt taken out at low rates has to be refinanced in 2025–27. I built the maturity profiles for four REITs from their filings, repriced the maturing debt at a higher rate, and flagged a "Red Zone" for the ones that fail too many tests.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1UIf8hAUptJh2spfXuyrhGxHV_eaP7zasBhPn-DdrDIo/edit?usp=sharing)
 
 ![Refinancing wall headline](assets/refi_wall_headline.svg)
 
-## Results
+**What I found** (refinancing at 8.5% instead of 6.5%)
+- **Boston Properties is the most exposed.** About 67% of its debt comes due in 2025–27, and the extra interest equals about 17.5% of FFO. Net debt is already 11.9x FFO
+- **Simon Property Group** reprices 41% of its debt, costing about 4.7% of FFO. It also lands in the Red Zone
+- **Equity Residential and Prologis stay out of it,** with less debt repricing and stronger cash flow behind it
 
-At a refinancing rate 200 bps higher (8.5% vs. 6.5%):
+**How the Red Zone works:** a REIT is flagged when it trips 2 of 4 tests: extra interest above 3% of FFO, net debt above 6x FFO, more than 30% of debt repricing, or a resilience score below 0.65.
 
-- **Boston Properties is the most exposed.** About **67% of its debt** comes due in 2025–27, adding about 17% of FFO in annual interest, on top of 11.9x net debt/EBITDA
-- **Simon Property Group:** 41% of debt reprices, about 4.7% of FFO. Also in the Red Zone
-- **Equity Residential and Prologis stay outside the Red Zone,** thanks to lower repricing and stronger cash flow
+**Notes:** I used FFO as the cash flow measure throughout, so the leverage figure is net debt to FFO rather than net debt to EBITDA. The executive summary is in `memo/` and the full framework is in [METHODOLOGY.md](METHODOLOGY.md).
 
-## How It Works
+## Pipeline
 
-1. **Maturity profile:** debt maturing in 2025, 2026 and 2027, plus floating-rate exposure, from company filings
-2. **Stress test:** incremental interest on repricing debt as a share of FFO
-3. **Resilience score:** weighted coverage, leverage, fixed-rate share and stress impact (0 to 1)
-4. **Red Zone:** a company is flagged when it trips 2 of 4 tests (interest hit > 3% of FFO, leverage > 6x, repricing > 30%, resilience < 0.65)
-
-## Files
-
+```mermaid
+flowchart LR
+    S0["10-K debt schedules<br/>maturities 2025–27"]
+    S1["Repricing stress<br/>+200 bps"]
+    S2["Extra interest<br/>as % of FFO"]
+    S3["Resilience score<br/>0 to 1"]
+    S4["Red Zone<br/>2 of 4 tests"]
+    S0 --> S1 --> S2 --> S3 --> S4
 ```
-memo/      executive summary
-assets/    headline chart and model screenshots
-```
-
-Full framework and assumptions: [METHODOLOGY.md](METHODOLOGY.md)
