@@ -9,13 +9,13 @@ I wanted to see which REITs get hurt most when debt taken out at low rates has t
 ![Refinancing wall headline](assets/refi_wall_headline.svg)
 
 **What I found** (refinancing at 8.5% instead of 6.5%)
-- **Boston Properties is the most exposed.** About 67% of its debt comes due in 2025–27, and the extra interest equals about 17.5% of FFO. Net debt is already 11.9x FFO
+- **Boston Properties is the most exposed.** About 67% of its debt comes due in 2025–27, and the extra interest equals about 17.5% of FFO. Its net debt is already 7.65x EBITDA, above the 6x test
 - **Simon Property Group** reprices 41% of its debt, costing about 4.7% of FFO. It also lands in the Red Zone
 - **Equity Residential and Prologis stay out of it,** with less debt repricing and stronger cash flow behind it
 
-**How the Red Zone works:** a REIT is flagged when it trips 2 of 4 tests: extra interest above 3% of FFO, net debt above 6x FFO, more than 30% of debt repricing, or a resilience score below 0.65.
+**How the Red Zone works:** a REIT is flagged when it trips 2 of 4 tests: extra interest above 3% of FFO, net debt above 6x EBITDA, more than 30% of debt repricing, or a resilience score below 0.65.
 
-**Notes:** I used FFO as the cash flow measure throughout, so the leverage figure is net debt to FFO rather than net debt to EBITDA. The executive summary is in `memo/` and the full framework is in [METHODOLOGY.md](METHODOLOGY.md).
+**Notes:** the stress test measures extra interest against FFO, the cash flow measure REITs report. Leverage uses each company's own reported net debt to EBITDA at year-end 2024 (BXP 7.65x, Simon 5.2x, Equity Residential 4.38x, Prologis 4.6x), with the source in the sheet. The executive summary is in `memo/` and the full framework is in [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Pipeline
 
