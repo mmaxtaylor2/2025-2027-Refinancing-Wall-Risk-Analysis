@@ -2,6 +2,8 @@
 
 **Skills:** Google Sheets · debt maturity analysis · interest rate stress testing · REIT credit analysis · scoring models
 
+**Keywords:** Refinancing risk · Interest rate risk · Debt maturity analysis · Credit analysis · Stress testing
+
 I wanted to see which REITs get hurt most when debt taken out at low rates has to be refinanced in 2025–27. I built the maturity profiles for four REITs from their filings, repriced the maturing debt at a higher rate, and flagged a "Red Zone" for the ones that fail too many tests.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1UIf8hAUptJh2spfXuyrhGxHV_eaP7zasBhPn-DdrDIo/edit?usp=sharing)
