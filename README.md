@@ -1,8 +1,6 @@
 # The 2025–2027 Refinancing Wall
 
-**Skills:** Google Sheets · debt maturity analysis · interest rate stress testing · REIT credit analysis · scoring models
-
-**Keywords:** Refinancing risk · Interest rate risk · Debt maturity analysis · Credit analysis · Stress testing
+**Skills:** Google Sheets · debt maturity analysis · interest rate stress testing · REIT credit analysis · scoring models · refinancing risk · interest rate risk
 
 I wanted to see which REITs get hurt most when debt taken out at low rates has to be refinanced in 2025–27. I built the maturity profiles for four REITs from their filings, repriced the maturing debt at a higher rate, and flagged a "Red Zone" for the ones that fail too many tests.
 
